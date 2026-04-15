@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildwithHarry</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="navbar">
+
+            <div class="logo">
+                <img src="images/sitelogo.png" alt="logo">
+            </div>
+            <div class="menu-toggle">☰</div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <div class="dropdown">
+                    <a href="services.html">Services ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="CommercialEstimating.html">Commercial Estimating</a>
+                        <a href="ResidentialEstimating.html">Residential Estimating</a>
+                        <a href="IndustrialEstimating.html">Industrial Estimating</a>
+                        <a href="BuildingEstimating.html">Building Estimating</a>
+                        <a href="FreelanceEstimating.html">Freelance Estimating</a>
+                        <a href="BlueprintEstimating.html">Blueprint Estimating</a>
+                        <a href="ElectricalEstimating.html">Electrical Estimating</a>
+                    </div>
+                </div>
+
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="call-box">
+                <a href="tel:++447988527676"> 07988 527676</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-text">
+            <h1>Build Confidently With <br> Professional Estimating Services</h1>
+
+            <p>Helping Contractors Turn Plans Into Profitable Projects</p>
+        </div>
+
+    </section>
+
+    <!-- Construction Estimating Services -->
+
+    <section class="section">
+
+        <h2>Accurate Construction Estimates</h2>
+
+        <div class="underline"></div>
+
+        <p>
+            Looking for a reliable platform for
+            <span class="highlight">construction estimating?</span>
+            Our team delivers precise estimates using industry leading software like Bluebeam,
+            Planswift, Accubid, and more. With expert knowledge and up to date tools,
+            we ensure your bids are accurate, competitive, and bid winning. From cost
+            planning to zip code based pricing, we provide services tailored to your project needs.
+        </p>
+
+        <p>
+            Our experts are trained to use tools like
+            <span class="highlight">
+                Bluebeam, Planswift, Accubid, RS Means, and more,
+            </span>
+
+            always keeping up with the latest software versions.
+            We offer zip code based pricing for accurate local estimates and
+            continually update our skills to meet global standards, ensuring every
+            project is estimated efficiently and effectively.
+        </p>
+    </section>
+
+    <!-- Services Objective -->
+
+    <section class="services-objective">
+        <div class="container">
+
+            <div class="services-row">
+
+                <!-- Left Side Text -->
+                <div class="services-text">
+                    <h2>Services Objective</h2>
+                    <ul>
+                        <li>Facilitate clients with the <strong>best estimation services</strong></li>
+                        <li>Skilled team assisting clients with <strong>precise project estimates</strong></li>
+                        <li>Help clients <strong>win bids</strong> across varying projects</li>
+                        <li><strong>Seasoned estimators</strong> with extensive market experience</li>
+                        <li>Professionals with <strong>in-depth knowledge</strong></li>
+                        <li>Ensure <strong>accurate and reliable services</strong></li>
+                    </ul>
+                </div>
+
+                <!-- Right Side Image -->
+                <div class="services-image">
+                    <img src="images/BG2.webp" alt="services image">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Top Counter Section -->
+
+    <section class="counter-section">
+
+        <div class="counter-box">
+            <i class="fa-solid fa-paper-plane"></i>
+            <h2 class="counter" data-target="597">0</h2>
+            <p>Project Handled</p>
+        </div>
+
+        <div class="counter-box">
+            <i class="fa-solid fa-users"></i>
+            <h2 class="counter" data-target="596">0</h2>
+            <p>Satisfied Clients</p>
+        </div>
+
+        <div class="counter-box">
+            <i class="fa-solid fa-chart-column"></i>
+            <h2 class="counter" data-target="98" data-suffix="%">0</h2>
+            <p>Success Rate</p>
+        </div>
+
+        <div class="counter-box">
+            <i class="fa-solid fa-earth-americas"></i>
+            <h2 class="counter" data-target="8" data-suffix="year">0</h2>
+            <p>Work Experience</p>
+        </div>
+
+    </section>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+
+        counters.forEach(counter => {
+
+            const suffix = counter.getAttribute('data-suffix') || '';
+            const target = +counter.getAttribute('data-target');
+            let current = 0;
+            const increment = target / 100;
+
+            const updateCounter = () => {
+                if (current < target) {
+                    current += increment;
+                    counter.innerText = Math.ceil(current) + suffix;
+                    setTimeout(updateCounter, 20);
+                } else {
+                    counter.innerText = target + suffix;
+                }
+            };
+
+            updateCounter();
+        });
+    </script>
+
+
+    <!-- Main Services Section -->
+
+    <section class="services">
+
+        <h2>Why Choose Our Construction Estimating Services?</h2>
+
+        <p class="desc">
+            Managing construction projects is challenging, especially when it comes
+            to accurate cost estimation. Our estimating services help contractors save time,
+            reduce errors, and win more bids with precise BOQs and professional cost estimates.
+        </p>
+
+
+        <div class="services-container">
+
+            <div class="service">
+
+                <i class="fa-solid fa-building"></i>
+
+                <div class="service-content">
+                    <h3>Commercial Construction Estimating</h3>
+                    <p>
+                        Managing a commercial construction project comes with multiple challenges,
+                        including tight deadlines, budgeting, and resource management. Our commercial
+                        estimating services help contractors prepare accurate BOQs and cost estimates
+                        to avoid financial risks and improve bid success. We provide detailed and reliable
+                        estimates that help you stay competitive and win more commercial projects with confidence.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service">
+
+                <i class="fa-solid fa-house"></i>
+
+                <div class="service-content">
+                    <h3>Residential Cost Estimating</h3>
+                    <p>
+                        Building or managing residential projects requires precise planning and accurate cost
+                        estimation. Our residential estimating services help homeowners and contractors get
+                        detailed BOQs, material takeoffs, and cost breakdowns at competitive rates. We ensure
+                        accurate estimates that support smooth project execution and better budget control.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service">
+
+                <i class="fa-solid fa-industry"></i>
+
+                <div class="service-content">
+                    <h3>Industrial Construction Estimating</h3>
+                    <p>
+                        Industrial projects require detailed planning and accurate cost control due to their
+                        complex structure and large-scale operations. Our industrial estimating services provide
+                        precise and well-structured cost estimates to help you manage budgets, reduce risks, and
+                        complete projects efficiently. Our experienced estimators work with different industries
+                        to deliver reliable estimation solutions.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service">
+
+                <i class="fa-solid fa-calculator"></i>
+
+                <div class="service-content">
+                    <h3>Cost Estimating Services</h3>
+                    <p>
+                        Preparing accurate cost estimates is essential for successful project execution.
+                        Our expert estimators create detailed and realistic cost estimates based on drawings
+                        and project requirements. This helps contractors avoid errors, manage budgets effectively,
+                        and achieve better project outcomes with confidence.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service">
+
+                <i class="fa-solid fa-ruler-combined"></i>
+
+                <div class="service-content">
+                    <h3>Building Takeoff & Estimates</h3>
+                    <p>
+                        Accurate material takeoff is the key to controlling project costs and avoiding overspending.
+                        Our building takeoff and estimation services provide precise quantity takeoffs and BOQs that
+                        help contractors plan their budgets and manage resources efficiently. With our detailed
+                        estimates, you can execute projects smoothly without financial stress.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service">
+
+                <i class="fa-solid fa-laptop"></i>
+
+                <div class="service-content">
+                    <h3>Freelance Estimation Services</h3>
+                    <p>
+                        Hiring a full-time estimation team can be expensive for contractors and small businesses.
+                        Our freelance estimation services provide a cost-effective solution where you only pay for
+                        the projects you need. We deliver accurate and professional estimates that help you save
+                        time, reduce expenses, and focus on growing your business.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="software-slider-section">
+
+        <h2>Our Software Expertise</h2>
+        <div class="underline"></div>
+
+        <div class="software-slider">
+
+            <div class="slider-track">
+
+                <!-- logos set 1 -->
+
+                <div class="slide"><img src="images/logo01.png"></div>
+                <div class="slide"><img src="images/logo2.png"></div>
+                <div class="slide"><img src="images/logo3.png"></div>
+                <div class="slide"><img src="images/logo4.png"></div>
+                <div class="slide"><img src="images/logo5.png"></div>
+                <div class="slide"><img src="images/logo6.webp"></div>
+
+                <!-- logos set 2 (duplicate for infinite effect) -->
+
+                <div class="slide"><img src="images/logo01.png"></div>
+                <div class="slide"><img src="images/logo2.png"></div>
+                <div class="slide"><img src="images/logo3.png"></div>
+                <div class="slide"><img src="images/logo4.png"></div>
+                <div class="slide"><img src="images/logo5.png"></div>
+                <div class="slide"><img src="images/logo6.webp"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <a href="https://wa.me/447988527676" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-text">Chat with us</span>
+    </a>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Left Side -->
+            <div class="footer-left">
+                <img src="images/sitelogo.png" class="footer-logo">
+
+                <p class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    +44 7988 527676
+                </p>
+
+                <p style="margin-bottom: 25px;" class="contact-info">
+                    <i class="fas fa-envelope"></i>
+                    buildwithharryconstruct@gmail.com
+                </p>
+
+                <div class="social-box">
+                    <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="footer-right">
+
+                <div class="footer-box">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="CommercialEstimating.html">Commercial Estimating</a></li>
+                        <li><a href="ResidentialEstimating.html">Residential Estimating</a></li>
+                        <li><a href="ElectricalEstimating.html">Electrical Estimating</a></li>
+                        <li><a href="BlueprintEstimating.html">Blueprint Estimating</a></li>
+                        <li><a href="FreelanceEstimating.html">Freelance Estimating</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="contact.html">FAQs</a></li>
+                        <li><a href="#">Reviews</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Build With Harry. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const nav = document.querySelector("nav");
+
+        toggle.addEventListener("click", () => {
+            nav.classList.toggle("active");
+        });
+
+        // Dropdown mobile click
+        const dropdown = document.querySelector(".dropdown");
+
+        dropdown.addEventListener("click", () => {
+            dropdown.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>
